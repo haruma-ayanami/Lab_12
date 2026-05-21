@@ -17,7 +17,7 @@ public partial class App : Application
             .ConfigureServices((context, services) =>
             {
                 string connectionString =
-                    "Server=.\\SQLEXPRESS;Database=PhoneBookDB_Lab_12_Tkachev_AD;Trusted_Connection=True;TrustServerCertificate=True;";
+                    "Server=.\\DBSRV\vip2025;Database=PhoneBookDB_Lab_12_Tkachev_AD_2407CA1;Trusted_Connection=True;TrustServerCertificate=True;";
 
                 services.AddDbContext<ApplicationContext>(options =>
                     options.UseSqlServer(connectionString));
